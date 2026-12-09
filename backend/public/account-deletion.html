@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Excluir conta • RCarPremium</title>
+<style>
+body{margin:0;font:16px system-ui,Arial;background:#101418;color:#e9edf1;min-height:100vh;display:grid;place-items:center;padding:20px}main{width:min(100%,500px);padding:28px;background:#1a2026;border:1px solid #4b535b;border-radius:18px}h1{margin-top:0}label{display:block;margin-top:16px}input{box-sizing:border-box;width:100%;padding:13px;border:1px solid #647182;border-radius:9px;background:#101418;color:#fff;font-size:16px}button{width:100%;margin-top:20px;border:none;background:#a13232;color:white;padding:15px;border-radius:9px;font-weight:700;font-size:16px;cursor:pointer}button:disabled{opacity:.5}p{line-height:1.55}a{color:#ffb470}#status{white-space:pre-wrap}
+</style>
+</head><body><main>
+<h1>Solicitar exclusão da conta</h1>
+<p>Essa opção elimina a conta de cliente e os dados associados mantidos <strong>neste servidor RCarPremium</strong>. Os dados registrados somente no celular precisam ser excluídos no aplicativo. Obrigações legais de retenção devem ser tratadas e informadas na <a href="/privacy">política de privacidade</a>.</p>
+<form id="form">
+<label for="email">E-mail cadastrado</label><input id="email" autocomplete="username" type="email" required/>
+<label for="password">Senha atual</label><input id="password" autocomplete="current-password" type="password" minlength="8" required/>
+<button id="confirm" type="submit">Excluir minha conta do servidor</button>
+</form>
+<p id="status" role="status" aria-live="polite"></p>
+<script>
+const form=document.getElementById('form'); const statusText=document.getElementById('status');
+form.addEventListener('submit',async (event)=>{
+ event.preventDefault();
+ if(!confirm('Confirma a exclusão permanente da conta do servidor?')) return;
+ document.getElementById('confirm').disabled=true;
+ statusText.textContent='Processando solicitação...';
+ const email=document.getElementById('email').value.trim(); const password=document.getElementById('password').value;
+ try{
+  const login=await fetch('/v1/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password}),cache:'no-store'});
+  if(!login.ok) throw Error('Não foi possível confirmar sua identidade. Verifique o e-mail e a senha.');
+  const credentials=await login.json();
+  const deletion=await fetch('/v1/auth/me',{method:'DELETE',headers:{'Content-Type':'application/json','Authorization':`Bearer ${credentials.access_token}`},body:JSON.stringify({password}),cache:'no-store'});
+  if(!deletion.ok) throw Error('Não foi possível concluir a exclusão. Procure o suporte oficial.');
+  statusText.textContent='Sua conta foi excluída deste servidor. Para apagar os dados locais do celular, use Privacidade e exclusão de conta no aplicativo.';
+  form.reset();
+ }catch(error){statusText.textContent=error.message;} finally{document.getElementById('confirm').disabled=false;}
+});
+</script>
+</main></body></html>

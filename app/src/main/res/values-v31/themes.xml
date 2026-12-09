@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Rcarpremium.Apresentacao" parent="Theme.Rcarpremium">
+        <item name="android:windowSplashScreenBackground">#FCFBFA</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_blank_icon</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#FCFBFA</item>
+        <item name="android:windowBackground">#FCFBFA</item>
+        <item name="android:statusBarColor">#FCFBFA</item>
+        <item name="android:navigationBarColor">#FCFBFA</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

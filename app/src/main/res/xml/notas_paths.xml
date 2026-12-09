@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="notas_privadas" path="notas_fiscais/"/>
+    <files-path name="holerites_privados" path="holerites/"/>
+</paths>

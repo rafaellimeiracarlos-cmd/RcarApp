@@ -1,0 +1,19 @@
+{
+  "kotlin": 76,
+  "xml": 100,
+  "activities": 47,
+  "ids": 317,
+  "intent_dependencies_tested": true,
+  "business_checks": {
+    "Atribuição verifica sessão CEO/DEV": true,
+    "Atribuição preserva autoria": true,
+    "Campo responsável serializado": true,
+    "Cadastro preserva responsável na edição": true,
+    "Funcionário vê produtos atribuídos": true,
+    "Registro de venda verifica permissão": true,
+    "Pausa de anúncio verifica sessão": true,
+    "Tela de gestão verifica sessão": true,
+    "Tokens de cargo restritos ao DEV": true
+  },
+  "errors": []
+}

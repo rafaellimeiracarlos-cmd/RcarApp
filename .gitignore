@@ -1,0 +1,30 @@
+# Gradle / Android build output
+.gradle/
+**/build/
+/build/
+.externalNativeBuild/
+.cxx/
+
+# Local IDE and SDK configuration
+.idea/
+*.iml
+local.properties
+
+# Android Studio / OS noise
+.DS_Store
+captures/
+Thumbs.db
+
+# Credenciais e artefatos privados de release
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+key.properties
+signing.properties
+upload_certificate.pem
+**/google-services.json
+**/service-account*.json
+**/secrets.properties

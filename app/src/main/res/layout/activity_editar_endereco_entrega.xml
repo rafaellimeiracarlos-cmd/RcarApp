@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#05090B">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/btnVoltarEditarEndereco"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:gravity="center"
+                    android:text="‹"
+                    android:textColor="#FF7A00"
+                    android:textSize="40sp"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <ImageView
+                    android:layout_width="100dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/rcarlogo" />
+
+                <Space
+                    android:layout_width="48dp"
+                    android:layout_height="1dp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtTituloTelaEndereco"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Novo endereço"
+                android:textColor="#FFFFFF"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtSubtituloTelaEndereco"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Adicione um endereço completo para receber pedidos com mais rapidez e segurança."
+                android:textColor="#9AA4AA"
+                android:textSize="14sp" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                app:cardBackgroundColor="#0C1419"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Identificação"
+                        android:textColor="#FF9A26"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Escolha um nome fácil para reconhecer este local, como casa, trabalho ou oficina."
+                        android:textColor="#8E9BA2"
+                        android:textSize="12sp" />
+
+                    <EditText
+                        android:id="@+id/edtTituloEndereco"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:layout_marginTop="12dp"
+                        android:background="@drawable/bg_input_dark_professional"
+                        android:hint="Nome do endereço (Casa, Trabalho...)"
+                        android:inputType="textCapWords"
+                        android:paddingHorizontal="16dp"
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#7E8B93" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                app:cardBackgroundColor="#0C1419"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Endereço de entrega"
+                        android:textColor="#FF9A26"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/edtRuaEndereco"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/bg_input_dark_professional"
+                        android:hint="Rua"
+                        android:inputType="textCapWords"
+                        android:paddingHorizontal="16dp"
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#7E8B93" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal">
+
+                        <EditText
+                            android:id="@+id/edtNumeroEndereco"
+                            android:layout_width="0dp"
+                            android:layout_height="52dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_dark_professional"
+                            android:hint="Número"
+                            android:inputType="text"
+                            android:paddingHorizontal="16dp"
+                            android:textColor="#FFFFFF"
+                            android:textColorHint="#7E8B93" />
+
+                        <Space android:layout_width="10dp" android:layout_height="1dp" />
+
+                        <EditText
+                            android:id="@+id/edtBairroEndereco"
+                            android:layout_width="0dp"
+                            android:layout_height="52dp"
+                            android:layout_weight="1.4"
+                            android:background="@drawable/bg_input_dark_professional"
+                            android:hint="Bairro"
+                            android:inputType="textCapWords"
+                            android:paddingHorizontal="16dp"
+                            android:textColor="#FFFFFF"
+                            android:textColorHint="#7E8B93" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal">
+
+                        <EditText
+                            android:id="@+id/edtCidadeEndereco"
+                            android:layout_width="0dp"
+                            android:layout_height="52dp"
+                            android:layout_weight="1.5"
+                            android:background="@drawable/bg_input_dark_professional"
+                            android:hint="Cidade"
+                            android:inputType="textCapWords"
+                            android:paddingHorizontal="16dp"
+                            android:textColor="#FFFFFF"
+                            android:textColorHint="#7E8B93" />
+
+                        <Space android:layout_width="10dp" android:layout_height="1dp" />
+
+                        <EditText
+                            android:id="@+id/edtEstadoEndereco"
+                            android:layout_width="0dp"
+                            android:layout_height="52dp"
+                            android:layout_weight="0.7"
+                            android:background="@drawable/bg_input_dark_professional"
+                            android:hint="UF"
+                            android:inputType="textCapCharacters"
+                            android:maxLength="2"
+                            android:paddingHorizontal="16dp"
+                            android:textColor="#FFFFFF"
+                            android:textColorHint="#7E8B93" />
+                    </LinearLayout>
+
+                    <EditText
+                        android:id="@+id/edtCepEndereco"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:layout_marginTop="12dp"
+                        android:background="@drawable/bg_input_dark_professional"
+                        android:hint="CEP"
+                        android:inputType="text"
+                        android:paddingHorizontal="16dp"
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#7E8B93" />
+
+                    <EditText
+                        android:id="@+id/edtComplementoEndereco"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:layout_marginTop="12dp"
+                        android:background="@drawable/bg_input_dark_professional"
+                        android:hint="Complemento (apartamento, bloco, referência...)"
+                        android:inputType="textCapSentences"
+                        android:paddingHorizontal="16dp"
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#7E8B93" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                app:cardBackgroundColor="#0C1419"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <CheckBox
+                        android:id="@+id/checkEnderecoPadrao"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="#FF9A26"
+                        android:text="Definir como endereço principal"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Este endereço será usado por padrão no checkout e ficará destacado na sua conta."
+                        android:textColor="#8E9BA2"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnCancelarEnderecoCompleto"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_button_secondary_dark"
+                    android:text="Cancelar"
+                    android:textAllCaps="false"
+                    android:textColor="#D4DBDF"
+                    android:textStyle="bold" />
+
+                <Space android:layout_width="12dp" android:layout_height="1dp" />
+
+                <Button
+                    android:id="@+id/btnSalvarEnderecoCompleto"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_button_primary_orange"
+                    android:text="Salvar endereço"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:paddingBottom="16dp"
+                android:text="Dica: mantenha rua, número, bairro e CEP atualizados para evitar atrasos ou falhas na entrega."
+                android:textColor="#77858D"
+                android:textSize="12sp"
+                android:gravity="center" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

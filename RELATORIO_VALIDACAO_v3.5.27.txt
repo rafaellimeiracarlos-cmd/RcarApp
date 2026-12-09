@@ -1,0 +1,17 @@
+RCarPremium v3.5.27 - Validação de pré-publicação
+30 de outubro de 2026
+
+APROVADO: análise estrutural de 133 XMLs.
+APROVADO: testes de backend 6/6.
+APROVADO: ausência das três senhas administrativas fixas históricas no código Android.
+APROVADO: bloqueio intencional de release até integração remota.
+APROVADO: backend com endpoint autenticado de exclusão e páginas web modelo.
+
+PENDENTE: compilação Android e testes Kotlin (Gradle 9.4.1 não pôde ser baixado; UnknownHostException services.gradle.org).
+PENDENTE: login/cadastro e papéis reais no backend, banco em produção e migração de dados.
+PENDENTE: controle de acesso de RH, Financeiro e holerites validado em servidor e criptografia em repouso.
+PENDENTE: política jurídica publicada, URL de exclusão publicada, URL do backend.
+PENDENTE: applicationId definitivo/validado, keystore privado, AAB assinado, Play App Signing.
+PENDENTE: conta Google Play Console, D-U-N-S conforme tipo de conta, informações comerciais/legais.
+
+STATUS FINAL: NÃO PRONTO PARA PLAY STORE. PRONTO PARA CONTINUAR AS ETAPAS DE PUBLICAÇÃO.

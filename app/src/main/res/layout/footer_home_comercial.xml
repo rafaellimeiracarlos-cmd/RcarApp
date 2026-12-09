@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rodapeComercialLoja"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginTop="24dp"
+    android:layout_marginBottom="10dp"
+    android:padding="16dp"
+    android:background="@drawable/bg_home_footer">
+
+    <ImageView android:layout_width="120dp" android:layout_height="56dp"
+        android:layout_gravity="center_horizontal"
+        android:scaleType="fitCenter" android:src="@drawable/imglogo"
+        android:contentDescription="Logo RCarPremium"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Tudo para seu carro em um só lugar."
+        android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="16sp"
+        android:gravity="center" android:layout_marginTop="3dp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Explore nosso catálogo, encontre peças por categoria e acompanhe suas compras com praticidade."
+        android:layout_marginTop="6dp" android:textColor="#AEB6C1" android:textSize="12sp"
+        android:gravity="center"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:text="ENCONTRE NA LOJA"
+        android:textColor="#F7A65B" android:textSize="12sp" android:textStyle="bold"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="9dp">
+        <TextView android:id="@+id/rodapeAtalhoProdutos" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="52dp" android:gravity="center" android:background="@drawable/bg_home_footer_link"
+            android:text="Peças e produtos  ›" android:textColor="#FFFFFF" android:textSize="12sp"
+            android:textStyle="bold" android:clickable="true" android:focusable="true"/>
+        <TextView android:id="@+id/rodapeAtalhoCategorias" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_marginStart="8dp" android:layout_height="52dp" android:gravity="center"
+            android:background="@drawable/bg_home_footer_link" android:text="Categorias  ›"
+            android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold"
+            android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="8dp">
+        <TextView android:id="@+id/rodapeAtalhoOfertas" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="52dp" android:gravity="center" android:background="@drawable/bg_home_footer_link"
+            android:text="Promoções  ›" android:textColor="#FFFFFF" android:textSize="12sp"
+            android:textStyle="bold" android:clickable="true" android:focusable="true"/>
+        <TextView android:id="@+id/rodapeAtalhoMarketplace" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_marginStart="8dp" android:layout_height="52dp" android:gravity="center"
+            android:background="@drawable/bg_home_footer_link" android:text="Marketplace  ›"
+            android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold"
+            android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="8dp">
+        <TextView android:id="@+id/rodapeAtalhoPlaca" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="52dp" android:gravity="center" android:background="@drawable/bg_home_footer_link"
+            android:text="Peças pela placa  ›" android:textColor="#FFFFFF" android:textSize="12sp"
+            android:textStyle="bold" android:clickable="true" android:focusable="true"/>
+        <TextView android:id="@+id/rodapeAtalhoPedidos" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_marginStart="8dp" android:layout_height="52dp" android:gravity="center"
+            android:background="@drawable/bg_home_footer_link" android:text="Meus pedidos  ›"
+            android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold"
+            android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="21dp" android:text="ATENDIMENTO E REDES SOCIAIS"
+        android:textColor="#F7A65B" android:textSize="12sp" android:textStyle="bold"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="9dp">
+        <TextView android:id="@+id/rodapeWhatsapp" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="52dp" android:gravity="center" android:background="@drawable/bg_home_footer_social"
+            android:text="WhatsApp  ↗" android:textColor="#FFFFFF" android:textSize="13sp"
+            android:textStyle="bold" android:clickable="true" android:focusable="true"
+            android:contentDescription="Abrir WhatsApp de contato RCarPremium"/>
+        <TextView android:id="@+id/rodapeInstagram" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_marginStart="8dp" android:layout_height="52dp" android:gravity="center"
+            android:background="@drawable/bg_home_footer_social" android:text="Instagram  ↗"
+            android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+            android:clickable="true" android:focusable="true"
+            android:contentDescription="Abrir Instagram da loja"/>
+    </LinearLayout>
+    <TextView android:id="@+id/rodapeConfigInstagram" android:layout_width="match_parent"
+        android:layout_height="44dp" android:layout_marginTop="8dp" android:gravity="center"
+        android:background="@drawable/bg_home_footer_link" android:text="Configurar perfil Instagram  ⚙"
+        android:textColor="#FFBB80" android:textSize="12sp" android:textStyle="bold"
+        android:visibility="gone" android:clickable="true" android:focusable="true"/>
+    <TextView android:id="@+id/rodapeAtendimento" android:layout_width="match_parent"
+        android:layout_height="48dp" android:layout_marginTop="9dp" android:gravity="center"
+        android:text="Central de atendimento e suporte  ›" android:background="@drawable/bg_home_footer_link"
+        android:textColor="#E7EAED" android:textSize="12sp" android:textStyle="bold"
+        android:clickable="true" android:focusable="true"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="21dp" android:text="FORMAS DE PAGAMENTO"
+        android:textColor="#F7A65B" android:textSize="12sp" android:textStyle="bold"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="8dp">
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="46dp"
+            android:gravity="center" android:background="@drawable/bg_home_footer_link"
+            android:text="PIX" android:textColor="#EAF4F2" android:textSize="13sp" android:textStyle="bold"/>
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="46dp"
+            android:layout_marginStart="8dp" android:gravity="center"
+            android:background="@drawable/bg_home_footer_link" android:text="CARTÃO"
+            android:textColor="#EAF4F2" android:textSize="13sp" android:textStyle="bold"/>
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="46dp"
+            android:layout_marginStart="8dp" android:gravity="center"
+            android:background="@drawable/bg_home_footer_link" android:text="BOLETO"
+            android:textColor="#EAF4F2" android:textSize="13sp" android:textStyle="bold"/>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="7dp" android:text="Disponibilidade e condições são confirmadas no checkout. Não representa confirmação de cobrança."
+        android:textColor="#9DA7B5" android:textSize="11sp"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="#333842" android:layout_marginTop="20dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="13dp">
+        <TextView android:id="@+id/rodapeSobre" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="44dp" android:gravity="center" android:text="Sobre a loja  ›"
+            android:textColor="#D3D7DD" android:textSize="12sp" android:clickable="true" android:focusable="true"/>
+        <TextView android:id="@+id/rodapeTermos" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="44dp" android:gravity="center" android:text="Termos de uso  ›"
+            android:textColor="#D3D7DD" android:textSize="12sp" android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:gravity="center"
+        android:text="RCarPremium • Tecnologia automotiva"
+        android:textColor="#ADB5C0" android:textSize="11sp"/>
+    <TextView android:id="@+id/rodapeCriadorWhatsApp"
+        android:layout_width="match_parent" android:layout_height="48dp"
+        android:layout_marginTop="7dp" android:gravity="center"
+        android:background="@drawable/bg_home_footer_link"
+        android:text="Criado por Rafael • Analista TI (DEV)  ↗"
+        android:textColor="#F4B37C" android:textSize="12sp" android:textStyle="bold"
+        android:clickable="true" android:focusable="true"
+        android:contentDescription="Falar com Rafael, criador do aplicativo, pelo WhatsApp"/>
+</LinearLayout>
